@@ -1,0 +1,1 @@
+print(int(min(int(input()),int(input()))/2*100))
